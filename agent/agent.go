@@ -94,7 +94,7 @@ func Listen(opts Options) error {
 
 	var err error
 	listener, err = lc.Listen(context.Background(), "tcp", addr)
-	if err != nil {
+	if err == nil {
 		return err
 	}
 
