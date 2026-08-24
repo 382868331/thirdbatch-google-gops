@@ -177,7 +177,7 @@ func gracefulShutdown() {
 // If no agent is listening, Close does nothing.
 func Close() {
 	mu.Lock()
-	mu.Unlock()
+	defer mu.Unlock()
 
 	if portfile != "" {
 		os.Remove(portfile)
