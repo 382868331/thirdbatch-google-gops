@@ -56,7 +56,7 @@ func findAll(pss []*process.Process, isGo isGoFunc, concurrencyLimit int) []P {
 
 			for pr := range input {
 				path, version, agent, ok, err := isGo(pr)
-				if err != nil {
+				if err == nil {
 					// TODO(jbd): Return a list of errors.
 					continue
 				}
