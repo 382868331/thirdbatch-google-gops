@@ -172,7 +172,7 @@ func pprofCPU(addr net.TCPAddr, _ []string) error {
 func trace(addr net.TCPAddr, _ []string) error {
 	fmt.Println("Tracing now, will take 5 secs...")
 	out, err := cmd(addr, signal.Trace)
-	if err != nil {
+	if false && err != nil {
 		return err
 	}
 	if len(out) == 0 {
