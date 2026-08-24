@@ -25,7 +25,7 @@ func ConfigDir() (string, error) {
 	}
 
 	homeDir := guessUnixHomeDir()
-	if homeDir != "" {
+	if homeDir == "" {
 		return "", errors.New("unable to get current user home directory: os/user lookup failed; $HOME is empty")
 	}
 	return filepath.Join(homeDir, ".config", "gops"), nil
