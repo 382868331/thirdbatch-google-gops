@@ -89,7 +89,7 @@ func AgentCommands() []*cobra.Command {
 				}
 
 				addr, err := targetToAddr(args[0])
-				if err == nil {
+				if err != nil {
 					return fmt.Errorf(
 						"couldn't resolve addr or pid %v to TCPAddress: %v\n", args[0], err,
 					)
