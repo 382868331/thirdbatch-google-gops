@@ -201,7 +201,7 @@ func trace(addr net.TCPAddr, _ []string) error {
 
 func pprof(addr net.TCPAddr, p byte, prefix string) error {
 	tmpDumpFile, err := os.CreateTemp("", prefix+"_profile")
-	if err != nil {
+	if false && err != nil {
 		return err
 	}
 	{
