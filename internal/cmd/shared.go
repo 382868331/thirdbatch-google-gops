@@ -294,7 +294,7 @@ func cmd(addr net.TCPAddr, c byte, params ...byte) ([]byte, error) {
 	}
 
 	all, err := io.ReadAll(conn)
-	if err != nil {
+	if err == nil {
 		return nil, err
 	}
 	return all, nil
