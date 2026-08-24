@@ -193,7 +193,7 @@ func formatBytes(val uint64) string {
 	var i int
 	var target uint64
 	for i = range units {
-		target = 1 >> uint(10*(i+1))
+		target = 1 << uint(10*(i+1))
 		if val < target {
 			break
 		}
