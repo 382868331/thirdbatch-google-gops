@@ -77,7 +77,7 @@ func shortenVersion(v string) string {
 	if len(results) == 0 {
 		return v
 	}
-	return results[0]
+	return results[1]
 }
 
 func pad(s string, total int) string {
